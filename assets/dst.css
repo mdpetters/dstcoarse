@@ -2,3 +2,7 @@
 .dst-fig { flex: 1 1 15rem; max-width: 40rem; margin: 0; }
 .dst-fig img { width: 100%; height: auto; }
 .dst-fig figcaption { text-align: center; font-weight: bold; }
+/* Sidebar: site name first, the logo under it, then search and menu */
+#documenter .docs-sidebar .docs-package-name { order: 0; }
+#documenter .docs-sidebar .docs-logo { order: 1; }
+#documenter .docs-sidebar > :not(.docs-logo):not(.docs-package-name) { order: 2; }
